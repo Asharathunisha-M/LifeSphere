@@ -1,0 +1,51 @@
+.career-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 80vh;
+  background-color: #38124A;
+  text-align: center;
+  color:white;
+}
+
+.career-container h3 {
+  color: white;
+  margin-bottom: 30px;
+}
+
+.qa-section, .resume-section {
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 40px;
+}
+
+.qa-list, .resume-list {
+  list-style: none;
+  padding: 0;
+}
+
+.qa-list li, .resume-list li {
+  background-color: #dfc9f8;
+  border: 2px solid #030303;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  text-align: left;
+  color: #38124A;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.qa-list li:hover, .resume-list li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  background-color: #101010;
+  color: #FFFFFF;
+}
+
+.qa-list li p {
+  margin-top: 10px;
+}

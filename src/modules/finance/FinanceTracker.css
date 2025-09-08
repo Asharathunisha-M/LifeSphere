@@ -1,0 +1,100 @@
+.finance-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 80vh;
+  background-color: #38124A;
+  text-align: center;
+  color:white
+}
+
+.finance-container h3 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.balance {
+  margin-bottom: 30px;
+}
+
+.income {
+  color: #f59fc1;
+  font-weight: bold;
+}
+
+.expense {
+  color: #f59fc1;
+  font-weight: bold;
+}
+
+.transaction-inputs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.transaction-inputs input, 
+.transaction-inputs select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #38124A;
+  outline: none;
+}
+
+.transaction-inputs button {
+  background-color: #EC4186;
+  color:white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.transaction-inputs button:hover {
+  background-color: #f3ebea;
+}
+
+.transactions-list {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  max-width: 400px;
+}
+
+.transactions-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e5c3fb;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  color: #38124A;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.transactions-list li.income {
+  border-left: 4px solid #edeaeb;
+}
+
+.transactions-list li.expense {
+  border-left: 4px solid #121212;
+}
+
+.transactions-list li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.transactions-list button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #0a0a0a;
+  font-size: 16px;
+}

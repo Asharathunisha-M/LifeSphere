@@ -1,0 +1,62 @@
+.community-container {
+  margin: 0 auto;
+  text-align: center;
+  background-color: #38124A; /* Keep dark purple background */
+  min-height: 100vh; /* Ensures it fills the viewport */
+  padding: 40px 20px; /* Adds space inside the container */
+  box-sizing: border-box; /* Include padding in width/height */
+}
+
+.community-title {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color:white;
+}
+
+.community-input {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.community-input input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #100f0f;
+  width: 70%;
+}
+
+.community-input button {
+  background-color: #EC4186;
+  color: #0c0c0c;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.community-input button:hover {
+  background-color: #EE544A;
+}
+
+.posts-title {
+  margin-bottom: 10px;
+  color: #38124A;
+}
+
+.posts-list {
+  list-style: none;
+  padding: 0;
+}
+
+.posts-list li {
+  background: #e5c3fb;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-align: left;
+  border: 1px solid #111112;
+}
