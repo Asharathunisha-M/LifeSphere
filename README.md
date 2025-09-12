@@ -22,15 +22,15 @@ LifeSphere is a React-based web application that combines essential personal and
 
 🖥️ Tech Stack
 
-Frontend: React.js, React Router
+              Frontend: React.js, React Router
 
-Styling: CSS (responsive design)
+              Styling: CSS (responsive design)
 
-Icons: React Icons
+              Icons: React Icons
 
-State Management: React Hooks (useState, useEffect)
+              State Management: React Hooks (useState, useEffect)
 
-Storage: LocalStorage for session & data persistence
+              Storage: LocalStorage for session & data persistence
 
 📂 Project Structure
 LifeSphere/
@@ -65,7 +65,7 @@ Run the app
 npm start
 
 
-Open in browser → http://localhost:3000
+Open in browser → https://asharathunisha-m.github.io/LifeSphere/
 
 📌 Future Enhancements
 
