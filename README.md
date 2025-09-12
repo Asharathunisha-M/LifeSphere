@@ -4,21 +4,21 @@ LifeSphere is a React-based web application that combines essential personal and
 
 🚀 Features
 
-🔑 User Authentication – Simple login system using localStorage.
+           🔑 User Authentication – Simple login system using localStorage.
 
-📊 Dashboard – Central hub with quick access to all modules.
+           📊 Dashboard – Central hub with quick access to all modules.
 
-✅ Productivity Toolkit – To-do list and task management.
+           ✅ Productivity Toolkit – To-do list and task management.
 
-🛠️ Utility Toolkit – Useful everyday tools.
+           🛠️ Utility Toolkit – Useful everyday tools.
 
-💼 Career Toolkit – Career resources and guidance.
+           💼 Career Toolkit – Career resources and guidance.
 
-💬 Community Board – Post and interact with peers.
+           💬 Community Board – Post and interact with peers.
 
-💰 Finance Tracker – Track personal expenses.
+           💰 Finance Tracker – Track personal expenses.
 
-👤 Profile Management – Edit profile, preferences, and password.
+           👤 Profile Management – Edit profile, preferences, and password.
 
 🖥️ Tech Stack
 
