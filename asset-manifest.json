@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/LifeSphere/static/css/main.32e18a2f.css",
+    "main.js": "/LifeSphere/static/js/main.3aba23e5.js",
+    "static/js/453.3d9c1f0d.chunk.js": "/LifeSphere/static/js/453.3d9c1f0d.chunk.js",
+    "index.html": "/LifeSphere/index.html",
+    "main.32e18a2f.css.map": "/LifeSphere/static/css/main.32e18a2f.css.map",
+    "main.3aba23e5.js.map": "/LifeSphere/static/js/main.3aba23e5.js.map",
+    "453.3d9c1f0d.chunk.js.map": "/LifeSphere/static/js/453.3d9c1f0d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.32e18a2f.css",
+    "static/js/main.3aba23e5.js"
+  ]
+}
