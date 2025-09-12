@@ -51,7 +51,7 @@ LifeSphere/
 
 Clone the repository
 
-git clone https://github.com//LifeSphere.git
+git clone https://github.com/Asharathunisha-M/LifeSphere.git
 cd LifeSphere
 
 
@@ -79,5 +79,5 @@ Open in browser → http://localhost:3000
 
 👨‍💻 Author
 
-Developed by Your Name
- ✨
+Developed by 
+ASHARATHUNISHA M ✨
